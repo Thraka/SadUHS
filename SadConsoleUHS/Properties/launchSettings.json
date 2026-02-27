@@ -1,0 +1,24 @@
+{
+  "profiles": {
+    "Beamish": {
+      "commandName": "Project",
+      "commandLineArgs": "\"Adventures Of Willy Beamish.uhs\""
+    },
+    "KQ1": {
+      "commandName": "Project",
+      "commandLineArgs": "\"King's Quest 1.uhs\""
+    },
+    "PQ2": {
+      "commandName": "Project",
+      "commandLineArgs": "\"PQ2.UHS\""
+    },
+    "SQ6": {
+      "commandName": "Project",
+      "commandLineArgs": "\"Space Quest 6.uhs\""
+    },
+    "Tesla": {
+      "commandName": "Project",
+      "commandLineArgs": "\"tesla-effect.uhs\""
+    }
+  }
+}
